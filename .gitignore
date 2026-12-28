@@ -1,5 +1,9 @@
-# Synology Diskstation
+# Synology Diskstation / macOS
 .DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
 
 # Prerequisites
 *.d
